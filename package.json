@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "step1": "ts-node src/01-in-memory-counter/index.ts",
-    "step2": "ts-node src/02-express-middleware/index.ts"
+    "step2": "ts-node src/02-express-middleware/index.ts",
+    "dev":"ts-node src/server.ts"
   },
   "keywords": [],
   "author": "",
